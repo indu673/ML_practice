@@ -3,7 +3,7 @@ import pandas as pd
 import pickle
 
 
-with open('loan_model.pkl') as file:
+with open('Loan_model.pkl') as file:
     model = pickle.load(file)
 
 
